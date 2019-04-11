@@ -2,6 +2,10 @@
 
 ### How to get started developing on this project
 
+### Zenhub
+* Issues are tracked using the Zenhub extension available at [https://www.zenhub.com/extension](https://www.zenhub.com/extension)
+
+
 ### Working on r2
 * get access to r2 by following instructions at [https://rcs.boisestate.edu/request-support/](https://rcs.boisestate.edu/request-support/)
 
@@ -37,7 +41,7 @@ sudo make install
 * naming: snake_case
 * no global objects
 * reduce coupling (avoid adding new dependencies)
-* avoid OO styles for this code (inheritance, abstraction, polymorphism)
+* avoid Object Oriented style for this code, especially inheritance.
 
 ### Testing the code
 * Think about how you can test your function
