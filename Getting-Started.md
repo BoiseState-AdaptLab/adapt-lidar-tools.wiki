@@ -2,10 +2,41 @@
 
 ### How to get started developing on this project
 
+### Try to manage stories tasks and bugs as described in CS 471. 
+[CS 471 Github Conventions Document](https://docs.google.com/document/d/1n78JTV60VaizwnwXWYNGCuV5p2be70zjR7gNWrTlEfc/edit)
+
 ### Zenhub
 * Issues are tracked using the Zenhub extension available at [https://www.zenhub.com/extension](https://www.zenhub.com/extension)
 
+#### User story template
+```
+As a TypeOfUserOrRole, I need to TBDGoal so that TBDBenefit
 
+**Acceptance Criteria:**
+- [ ] Given TBDContext, when TBDTrigger, then TBDSomeResult
+- [ ] Given TBDContext, when TBDTrigger, then TBDSomeResult
+- [ ] Given TBDContext, when TBDTrigger, then TBDSomeResult
+```
+
+#### Bug report template 
+```
+TBDDescription
+
+**Steps to Reproduce:**
+1. TBD
+2. 
+3. 
+4. 
+
+**Actual Results:**
+TBD
+
+**Expected Results:**
+TBD
+
+**Other notes:**
+TBD
+```
 ### Working on r2
 * get access to r2 by following instructions at [https://rcs.boisestate.edu/request-support/](https://rcs.boisestate.edu/request-support/)
 
