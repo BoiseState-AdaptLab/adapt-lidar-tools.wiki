@@ -80,7 +80,7 @@ TBD
 
 </p></details>
 
-More details on how we use SCRUM on the [How We Use SCRUM](https://github.com/BoiseState/lidarDataProcessing/wiki/How-We-Use-SCRUM) page.
+**More details on how we use SCRUM on the [How We Use SCRUM](https://github.com/BoiseState/lidarDataProcessing/wiki/How-We-Use-SCRUM) page.**
 
 ### Testing and QA
 I've made this mistake a few times: Always try compiling and running your program on R2 before you push it-- Sometimes your local machine might not run into the same errors that R2 does, and knowing there's a machine everyone can use that definitely runs the program is convenient.
